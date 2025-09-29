@@ -1,0 +1,130 @@
+.App {
+  text-align: center;
+}
+
+.nav-bar{
+  width: 80vw;
+  height: 10vh;
+  background-color: antiquewhite;
+  margin: auto;
+  display: flex;
+  justify-content: space-around;
+  align-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.nav-bar button{
+  padding: 2.5vh;
+  margin: auto;
+  cursor: pointer;
+  border-radius: 2vw;
+}
+
+.nav-bar button:hover{
+  background-color: aqua;
+}
+
+.pet-image{
+  max-width: 50vw;
+  height: 40vw;
+  object-fit: contain;
+}
+
+.pet-buttons{
+  max-width: 15vw;
+  margin: auto;
+  border-bottom-left-radius: 2vw;
+  border-bottom-right-radius: 2vw;
+  height: 8vh;
+  background-color: antiquewhite;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.pet-buttons button{
+  border-radius: 1.5vw;
+  padding: 1vh;
+  cursor: pointer;
+}
+
+.pet-buttons button:hover{
+  background-color: aquamarine;
+}
+
+.pet-info{
+  max-width: 80vw;
+  display: flex;
+  flex-wrap: nowrap;
+  margin: auto;
+  align-items: center;
+}
+
+.pet-info img{
+  margin-right: 2vw;
+}
+
+.showdown-container{
+  width: 80vw;
+  height: 80vh;
+  background-color: bisque;
+  margin: 5vh auto auto auto;
+  border-radius: 1vw;
+  display: flex;
+  justify-content: center;
+}
+
+
+.cat-container, .dog-container{
+  width: 45%;
+  height: 90%;
+  /* background-color: aqua; */
+  margin: auto;
+}
+
+.cat-image-container, .dog-image-container{
+  background-color: azure;
+  height: 85%;
+  width: 90%;
+  margin: 1vh auto auto auto;
+  display: flex;
+  align-items: center;
+}
+
+.cat-image-container img, .dog-image-container img{
+  max-width: 90%;
+  max-height: 85%;
+  object-fit: contain;
+  margin: auto;
+} 
+
+.cat-vote-container, .dog-vote-container{
+  height: 12%;
+  width: 90%;
+  background-color: burlywood;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin: auto;
+  align-content: center;
+  overflow: hidden;
+}
+
+.pet-vote{
+  margin: auto;
+  padding: 2vh;
+  border-radius: 1vh;
+  cursor: pointer;
+}
+
+.cat-vote-container h1, .dog-vote-container h1{
+  padding-right: 15vh;
+  margin: auto;
+}
+
+.pet-vote:hover{
+  background-color: cadetblue;
+  color: antiquewhite;
+}
